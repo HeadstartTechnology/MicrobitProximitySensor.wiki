@@ -20,8 +20,9 @@ The required electronic components and mechanical parts to build the Proximity M
 | 6mm M3 nylon Spacer   |               | 2335                   | 2        |
 
 Parts can be order from [Kitronik.co.uk](https://www.kitronik.co.uk)
-
+A big Thank You to Phil, Kevin and the entire team at Kitronik for supporting this project!
 
 Simple Code Example (more to be added soon):
 
 ![](https://headstart.technology/wp-content/uploads/2020/12/proximity_simplest.jpg)
+

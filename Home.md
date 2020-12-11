@@ -24,5 +24,5 @@ A big Thank You to Phil, Kevin and the entire team at Kitronik for supporting th
 
 Simple Code Example (more to be added soon):
 
-![](https://headstart.technology/wp-content/uploads/2020/12/proximity_simplest.jpg)
+![](https://headstart.technology/wp-content/uploads/2020/12/socialdistancing.jpg)
 
